@@ -1,0 +1,249 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background-color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+}
+header{
+  width: 100%;
+  background-color: #fff;
+  padding: 20px 0;
+}
+.design #logo{
+  float: left;
+  padding-left: 80px;
+  text-decoration: none;
+  align-items: center;
+  color: teal;
+}
+nav{
+  display: flex;
+  justify-content: center;
+  color: black;
+}
+nav ul{
+  display: flex;
+  gap: 30px;
+}
+nav ul li{
+  list-style: none;
+}
+nav ul li a{
+  color: black;
+  text-decoration: none;
+}
+.btn{
+  padding-left: 80px;
+}
+.btn button{
+  background-color: skyblue;
+  color: #fff;
+  border: 2px solid skyblue;
+  letter-spacing: 2px;
+  width: 100px;
+  height: 30px;
+  cursor: pointer;
+}
+.hero ,.about{
+  padding: 120px 0;
+}
+/* hero-section */
+.hero{
+  width: 100%;
+  background-image: url(../images/food\ and\ party.jpeg);
+  padding: 120px 0;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.hero h1{
+  text-align: center;
+  font: 20px;
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+.hero p{
+  text-align: center;
+  color: #fff;
+}
+#butn{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+#butn button{
+  letter-spacing: 2px;
+  color: black;
+  background-color: skyblue;
+  border: 2px solid skyblue;
+  cursor: pointer;
+  height: 40px;
+}
+#butn button:hover{
+  background-color: transparent;
+}
+.All{
+
+}
+#wrapper{
+  display: flex;
+  justify-content: center;
+  background-color: white;
+  gap: 80px;
+  width: 70%;
+  height: 100px;
+  box-shadow: 5px 10px 10px;
+}
+.wrapper-2{
+  display: flex;
+  justify-content: center;
+}
+#wrapper h1{
+  margin-top: 10px;
+  color: skyblue;
+}
+/* about */
+.about{
+  width: 100%;
+  background-color: rgb(252, 252, 252);
+  margin-top: 50px;
+}
+.about h1{
+  text-align: center;
+  font: 22px;
+}
+.about p{
+  text-align: center;
+  margin-bottom: 20px;
+}
+#about-wrapper{
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+.image{
+  box-shadow: 5px 10px 10px;
+}
+/* services */
+.services{
+  background-color: rgb(236, 233, 233);
+  width: 100%;
+  height: 400px;
+}
+#services-wrapper{
+  display: flex;
+  justify-content: center;
+}
+.services h3{
+  margin-top: 180px;
+  font: 20px;
+  color: skyblue;
+  text-align: center;
+ margin-right: 200px;
+}
+.services p{
+  margin-top: 10px;  
+}
+#brtns{
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+  padding-right: 200px;
+}
+#brtns button{
+  background-color: teal;
+  border: 2px solid teal;
+  letter-spacing: 2px;
+}
+/* news-letter */
+.news-letter{
+  width: 100%;
+   background-color: gainsboro;
+}
+#middle h4{
+  text-align: center;
+  margin-top: 50px;
+}
+.all-2{
+  display: flex;
+  justify-content: center;
+  background-color: #fff;
+  border-radius: 10px;
+  border: 2px solid #fff;
+  width: 70%;  
+  height: 200px;
+  box-shadow: 5px 10px 10px;
+  height: 180px;
+}
+
+.cover{
+  display: flex;
+  justify-content: center;
+  padding: 80px ;
+}
+.news-letter h4{
+  margin-top: 20px;
+}
+#button{
+ display: flex;
+ justify-content: center;
+ gap: 10px;
+ padding-top: 10px;
+ font: 0;
+}
+#right img{
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 50px;
+}
+#button-1 button{
+  padding: 0 40px;
+  background-color: #e1dfdf;
+  border: 2px solid  #e1dfdf;
+  color:  rgb(93, 93, 93); 
+}
+#button-2 button{
+  background-color: teal;
+  padding: 0 2px;
+  border: 2px solid teal;
+}
+#button-2 button:hover{
+  cursor: pointer;
+  background-color: transparent;
+}
+/* menu */
+.menu{
+  width: 100%;
+
+
+  
+}
+.miges-all{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+padding-top: 20px;
+}
+#miges-1 img{
+  
+}
+#miges-ALL{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+#miges-2 img{
+  padding-top: 20px;
+}
+
+
+
+
+
+
+  
